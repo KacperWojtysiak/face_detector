@@ -1,5 +1,7 @@
 # Project specific
 dataset/
+# Generated RKNN intermediate artifacts
+artifacts/rknn/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
