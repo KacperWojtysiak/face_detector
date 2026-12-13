@@ -1,0 +1,12 @@
+{
+  "input_size": 640,
+  "variant": "int8_kl_divergence_channel_n500_640",
+  "onnx_model": "/home/kacper/code/face_detector/models/face_detection_yunet_2023mar.onnx",
+  "quantize": true,
+  "num_calib": 500,
+  "algorithm": "kl_divergence",
+  "method": "channel",
+  "quant_img_RGB2BGR": true,
+  "optimization_level": 3,
+  "model_size_bytes": 525453
+}

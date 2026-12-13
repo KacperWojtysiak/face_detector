@@ -1,0 +1,11 @@
+{
+  "variant": "int8_mmse_channel_n100",
+  "onnx_model": "/home/kacper/code/face_detector/models/face_detection_yunet_2023mar.onnx",
+  "quantize": true,
+  "num_calib": 100,
+  "algorithm": "mmse",
+  "method": "channel",
+  "quant_img_RGB2BGR": true,
+  "optimization_level": 2,
+  "model_size_bytes": 525453
+}
